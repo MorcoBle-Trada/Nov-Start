@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link
+    rel="stylesheet" href="index.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+  <style>
+    body {
+  /* margin: 0;
+  padding: 0; */
+  font-family: Roboto, arial, helvetica;
+}
+.video-section {
+  padding: 50px 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  padding: 18px;
+  position: relative;
+}
+.video-time {
+  width: 45px;
+  height: 25px;
+  position: absolute;
+  bottom: 128px;
+  right: 28px;
+  background-color: #000000;
+  border-radius: 6px;
+}
+.time-info {
+  width: 35px;
+  height: 20px;
+  color: #ffffff;
+  margin-top: 4px;
+  margin-left: 3px;
+  font-size: 14px;
+}
+
+.video-card:hover {
+  background-color: rgb(244, 225, 225);
+  border-radius: 14px;
+}
+.thumbnail {
+  border-radius: 12px;
+}
+.thumbnail:hover {
+  border-radius: 0px;
+}
+.video-info {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.channel-pic {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+.video-sub {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.video-sub h3 {
+  margin: 0;
+  padding: 0;
+}
+.video-channel {
+  margin: 0;
+  font-size: 15px;
+  color: rgb(107, 106, 106);
+}
+.video-stats {
+  font-size: 15px;
+  color: rgb(105, 104, 104);
+}
+
+  </style>
+  <body>
+
+    <nav>
+      <div class="left-box">
+        <i class="fa-solid fa-bars hamburger"></i>
+        <div class="logo-box">
+          <img class="logo" src="asset/YouTube-Logo.wine.svg" alt="Logo" />
+          <p class="country">NG</p>
+        </div>
+      </div>
+      <div class="middle-box">
+        <form class="search-box">
+          <input class="input" type="search" placeholder="Search" />
+          <button type="reset" class="input-close">
+            <i class="fa-solid fa-close"></i>
+          </button>
+          <i class="fa-solid fa-magnifying-glass input-lens"></i>
+
+          <button type="submit" class="lens">
+            <i class="fa-solid fa-magnifying-glass lens-icon"></i>
+          </button>
+        </form>
+        <button class="Microphone-Btn">
+          <i class="fa-solid fa-microphone microphone"></i>
+        </button>
+      </div>
+      <div class="right-box">
+        <button class="create-btn">
+          <i class="fa-solid fa-plus"></i>Create
+        </button>
+        <button class="Notification-Btn">
+          <i class="fa-regular fa-bell bell-icon"></i>
+          <div class="Badge">9+</div>
+        </button>
+        <img class="profile" src="asset/IMG_20220129_085827_311.jpg" />
+      </div>
+    </nav>
+
+        <section class="video-section">
+      <div class="video-card">
+        <img
+          src="https://i.ytimg.com/vi/WR1ydijTx5E/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs8Kxym5NgHrDMdy9OuiwBgVRaVQ"
+          alt="thumbnail"
+          class="thumbnail"
+          
+        />
+        <badge-shape class="video-time">
+          <div class="time-info">
+              12:45
+          </div>
+        </badge-shape>
+       
+        <div class="video-info">
+          <img
+            class="channel-pic"
+            src="asset/IMG_20220129_085827_311.jpg"
+            alt="thumbnail"
+          />
+          <div class="video-sub">
+            <h3 class="video-title">How to Learn to code in 2026 (Without Wasting Time)</h3>
+            <p class="video-channel">MorcoBle Trada</p>
+            <div class="video-stats">
+              <span>39K views &#8226; 1 months ago</span>
+            </div>
+          </div>
+        </div> 
+      </div>
+      
+      <div class="video-card">
+        <img
+          src="https://i.ytimg.com/vi/WR1ydijTx5E/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs8Kxym5NgHrDMdy9OuiwBgVRaVQ"
+          alt="thumbnail"
+          class="thumbnail"
+        />
+          <badge-shape class="video-time">
+          <div class="time-info">
+            12:45
+          </div>
+        </badge-shape>
+        <div class="video-info">
+          <img
+            class="channel-pic"
+            src="asset/IMG_20220129_085827_311.jpg"
+            alt="thumbnail"
+          />
+          <div class="video-sub">
+            <h3 class="video-title">How to Learn to code in 2026 (Without Wasting Time)</h3>
+            <p class="video-channel">MorcoBle Trada</p>
+            <div class="video-stats">
+              <span>39K views &#8226; 1 months ago</span>
+            </div>
+          </div>
+        </div> 
+      </div>
+
+            <div class="video-card">
+        <img
+          src="https://i.ytimg.com/vi/WR1ydijTx5E/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs8Kxym5NgHrDMdy9OuiwBgVRaVQ"
+          alt="thumbnail"
+          class="thumbnail"
+        />
+          <badge-shape class="video-time">
+          <div class="time-info">
+            12:45
+          </div>
+        </badge-shape>
+        <div class="video-info">
+          <img
+            class="channel-pic"
+            src="asset/IMG_20220129_085827_311.jpg"
+            alt="thumbnail"
+          />
+          <div class="video-sub">
+            <h3 class="video-title">How to Learn to code in 2026 (Without Wasting Time)</h3>
+            <p class="video-channel">MorcoBle Trada</p>
+            <div class="video-stats">
+              <span>39K views &#8226; 1 months ago</span>
+            </div>
+          </div>
+        </div> 
+      </div>
+
+            <div class="video-card">
+        <img
+          src="https://i.ytimg.com/vi/WR1ydijTx5E/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs8Kxym5NgHrDMdy9OuiwBgVRaVQ"
+          alt="thumbnail"
+          class="thumbnail"
+        />
+          <badge-shape class="video-time">
+          <div class="time-info">
+            12:45
+          </div>
+        </badge-shape>
+        <div class="video-info">
+          <img
+            class="channel-pic"
+            src="asset/IMG_20220129_085827_311.jpg"
+            alt="thumbnail"
+          />
+          <div class="video-sub">
+            <h3 class="video-title">How to Learn to code in 2026 (Without Wasting Time)</h3>
+            <p class="video-channel">MorcoBle Trada</p>
+            <div class="video-stats">
+              <span>39K views &#8226; 1 months ago</span>
+            </div>
+          </div>
+        </div> 
+      </div>
+
+            <div class="video-card">
+        <img
+          src="https://i.ytimg.com/vi/WR1ydijTx5E/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs8Kxym5NgHrDMdy9OuiwBgVRaVQ"
+          alt="thumbnail"
+          class="thumbnail"
+        />
+          <badge-shape class="video-time">
+          <div class="time-info">
+            12:45
+          </div>
+        </badge-shape>
+        <div class="video-info">
+          <img
+            class="channel-pic"
+            src="asset/IMG_20220129_085827_311.jpg"
+            alt="thumbnail"
+          />
+          <div class="video-sub">
+            <h3 class="video-title">How to Learn to code in 2026 (Without Wasting Time)</h3>
+            <p class="video-channel">MorcoBle Trada</p>
+            <div class="video-stats">
+              <span>39K views &#8226; 1 months ago</span>
+            </div>
+          </div>
+        </div> 
+      </div>
+
+        <div class="video-card">
+        <img
+          src="https://i.ytimg.com/vi/WR1ydijTx5E/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs8Kxym5NgHrDMdy9OuiwBgVRaVQ"
+          alt="thumbnail"
+          class="thumbnail"
+        />
+          <badge-shape class="video-time">
+          <div class="time-info">
+            12:45
+          </div>
+        </badge-shape>
+        <div class="video-info">
+          <img
+            class="channel-pic"
+            src="asset/IMG_20220129_085827_311.jpg"
+            alt="thumbnail"
+          />
+          <div class="video-sub">
+            <h3 class="video-title">How to Learn to code in 2026 (Without Wasting Time)</h3>
+            <p class="video-channel">MorcoBle Trada</p>
+            <div class="video-stats">
+              <span>39K views &#8226; 1 months ago</span>
+            </div>
+          </div>
+        </div> 
+      </div>
+
+            <div class="video-card">
+        <img
+          src="https://i.ytimg.com/vi/WR1ydijTx5E/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs8Kxym5NgHrDMdy9OuiwBgVRaVQ"
+          alt="thumbnail"
+          class="thumbnail"
+        />
+          <badge-shape class="video-time">
+          <div class="time-info">
+            12:45
+          </div>
+        </badge-shape>
+        <div class="video-info">
+          <img
+            class="channel-pic"
+            src="asset/IMG_20220129_085827_311.jpg"
+            alt="thumbnail"
+          />
+          <div class="video-sub">
+            <h3 class="video-title">How to Learn to code in 2026 (Without Wasting Time)</h3>
+            <p class="video-channel">MorcoBle Trada</p>
+            <div class="video-stats">
+              <span>39K views &#8226; 1 months ago</span>
+            </div>
+          </div>
+        </div> 
+      </div>
+
+      
+    </section>
+     
+  </body>
+</html>

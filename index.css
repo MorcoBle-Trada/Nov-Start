@@ -1,0 +1,240 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      /* outline: 1px solid red; */
+    }
+  nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      /* background-color: aqua; */
+      margin: 10px;
+      gap: 10px;
+    }
+    .left-box {
+      /* background-color: red; */
+      flex: 25%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-left: 10px;
+    }
+    /* .logo {
+      width: 120px;
+    } */
+    .left-box .hamburger {
+      font-size: 25px;
+    }
+    .left-box .logo {
+      width: 120px;
+    }
+    .left-box .logo-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .left-box .logo-box .country {
+      font-family: "Arial";
+      font-size: 10px;
+      position: absolute;
+      top: 0;
+      right: 0;
+    }
+
+    .middle-box {
+      /* background-color: blue; */
+      display: flex;
+      flex: 50%;
+      align-items: center;
+      gap: 20px;
+      /* background-color: black; */
+      max-width: 640px;
+    }
+    .search-box {
+      position: relative;
+      display: flex;
+      width: 100%;
+    }
+
+    .input-lens,
+    .input-close {
+      position: absolute;
+      top: 30%;
+      font-size: 10px;
+    }
+    .input-lens {
+      left: 10px;
+      display: none;
+    }
+    .input-close {
+      right: 70px;
+      display: none;
+    }
+
+    .search-box .input {
+      outline: 1px solid #c2c2c2;
+      border-bottom-left-radius: 50px;
+      border-top-left-radius: 50px;
+      padding-left: 15px;
+      font-size: 15px;
+      width: 100%;
+      height: 40px;
+      border: none;
+      /* background-color: red; */
+    }
+    .search-box .input:focus {
+      outline: 1px solid blue;
+      box-shadow: inset 0 1px 2px gray;
+      padding-left: 35px;
+      padding-right: 30px;
+    }
+
+    .search-box .input:focus ~ .input-lens {
+      display: flex;
+      align-items: center;
+      font-size: 16px;
+    }
+    .search-box .input:not(:placeholder-shown) ~ .input-close {
+      display: flex;
+      align-items: center;
+      font-size: 16px;
+    }
+    .search-box .input-close {
+      background-color: #ffffff;
+      border: none;
+    }
+
+    /* .search-box input[type="search"]::-webkit-search-decoration,
+    .search-box input[type="search"]::-webkit-search-cancel-button,
+    .search-box input[type="search"]::-webkit-search-results-button,
+    .search-box input[type="search"]::-webkit-search-results-decoration {
+      display: none;
+    } */
+
+    .middle-box .lens {
+      outline: 1px solid #c2c2c2;
+      border: none;
+      background-color: #f0f0f0;
+      width: 75px;
+      border-bottom-right-radius: 50px;
+      border-top-right-radius: 50px;
+      height: 40px;
+    }
+    .middle-box .lens:hover,
+    .middle-box .lens:focus {
+      background-color: #d4d4d4;
+    }
+
+    .middle-box .lens-icon {
+      /* width: 100%; */
+      font-size: 20px;
+    }
+    .middle-box .Microphone-Btn {
+      /* display: flex;
+        align-items: center; */
+      border-radius: 50px;
+      height: 40px;
+      aspect-ratio: 1/1;
+      border: none;
+      /* background-color: gray; */
+    }
+    .middle-box .microphone {
+      font-size: 20px;
+    }
+
+    .right-box {
+      /* background-color: purple; */
+      flex: 25%;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      justify-content: flex-end;
+      margin-right: 10px;
+    }
+    .right-box button {
+      margin-left: 20px;
+    }
+    .create-btn {
+      width: 100px;
+      height: 40px;
+      border-radius: 25px;
+      border: none;
+      font-size: 14px;
+    }
+    .right-box .profile {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+    .Notification-Btn {
+      width: 35px;
+      height: 35px;
+      border: none;
+      border-radius: 50%;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: white;
+    }
+    .Notification-Btn .bell-icon {
+      font-size: 20px;
+      color: black;
+    }
+    .Badge {
+      background-color: red;
+      color: white;
+      padding: 1px 2px;
+      font-size: smaller;
+      border-radius: 20px;
+      position: absolute;
+      top: 0;
+      left: 20px;
+    }
+    .Notification-Btn:hover {
+      background-color: gray;
+    }
+
+    @media (max-width:600px) {
+      /* nav {
+        display: none;
+      } */
+      /* .middle-box .input {
+        display: none;
+      }
+      .middle-box .lens {        
+        border: none;
+        width: 50px;
+        border-radius: 50px;
+        height: 40px;}
+
+      .video-section {
+        grid-template-columns: 1fr;
+      }
+      /* .middle-box .search-box {
+        display: none;
+      } */
+      /* .right-box {
+        display: none;
+      } */
+      .middle-box .lens {
+        border: none;
+         border: none;
+        width: 50px;
+        border-radius: 50px;
+        height: 40px;
+      }
+      .middle-box .input {
+        display: none;
+      }
+      .middle-box .Microphone-Btn {
+        display: none;
+      }
+      .video-section {
+        grid-template-columns: 1fr;
+      }
+    }
+        /* @media (orientation: portrait) and (max-width:700px) {
+
+    } */
